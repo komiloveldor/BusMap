@@ -1,0 +1,61 @@
+// Hozircha statik ma'lumot qaytaradi.
+// Backend tayyor bo'lganda faqat shu faylning ichini o'zgartirasiz:
+// masalan fetch("http://.../api/locations").then(res => res.json())
+// Componentlarga umuman tegilmaydi.
+
+// Barcha manzillar bitta ro'yxatda, hozirgi tanlangan shahar
+// "isCurrent: true" bilan belgilangan. "Joy Tanlang" tugmasi
+// bosilganda shu ro'yxatning hammasi ko'rinadi (Yangiyer shahar ham
+// ichida, alohida ajratilmagan holda).
+export const getAllLocations = async () => {
+  return [
+    { id: 1, name: "Yangiyer shahar", isCurrent: true },
+    { id: 2, name: "Mikrayon" },
+    { id: 3, name: "Shanxay" },
+    { id: 4, name: "Xovos" },
+    { id: 5, name: "Bozor" },
+  ];
+};
+
+// Har bir avtobus obyekti Figma'dagi "Trip Result Detail" ekraniga mos
+// bosqichlar (steps) ro'yxatini o'z ichiga oladi.
+export const getActiveBuses = async () => {
+  return [
+    {
+      id: 1,
+      busNumber: "12-son",
+      from: "Meskel Maydoni",
+      to: "Bozor",
+      totalKm: 8.1,
+      steps: [
+        { icon: "walk", label: "Meskel Maydoni bekatiga piyoda boring", time: "12:00 PM", status: "done" },
+        { icon: "bus", label: "Avtobus mashruti: Meskel Square → Bozor", time: "12:05 PM", status: "active" },
+        { icon: "check", label: "Bozorga yetib kelish", time: "12:24 PM", status: "pending" },
+      ],
+    },
+    {
+      id: 2,
+      busNumber: "7-son",
+      from: "Mikrayon",
+      to: "Yangiyer shahar",
+      totalKm: 5.6,
+      steps: [
+        { icon: "walk", label: "Mikrayon bekatiga piyoda boring", time: "12:10 PM", status: "done" },
+        { icon: "bus", label: "Avtobus mashruti: Mikrayon → Yangiyer", time: "12:12 PM", status: "active" },
+        { icon: "check", label: "Yangiyer shaharga yetib kelish", time: "12:40 PM", status: "pending" },
+      ],
+    },
+    {
+      id: 3,
+      busNumber: "3-son",
+      from: "Bozor",
+      to: "Meskel Maydoni",
+      totalKm: 7.0,
+      steps: [
+        { icon: "walk", label: "Bozor bekatiga piyoda boring", time: "11:55 AM", status: "done" },
+        { icon: "bus", label: "Avtobus mashruti: Bozor → Meskel Maydoni", time: "12:00 PM", status: "done" },
+        { icon: "check", label: "Meskel Maydoniga yetib kelish", time: "12:18 PM", status: "active" },
+      ],
+    },
+  ];
+};

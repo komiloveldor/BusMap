@@ -1,0 +1,171 @@
+.asosiy-page {
+  min-height: 100vh;
+  padding: 90px 20px 100px;
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.asosiy-title {
+  color: #16351f;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 24px;
+}
+
+.bus-list {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bus-card {
+  background: #dcf0d0;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.route-bar {
+  background: #3eae6f;
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.route-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.route-bar-text {
+  font-size: 14px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.route-bar-km {
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.route-bar-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.route-bar-pin {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: #e05a4e;
+  flex-shrink: 0;
+}
+
+.route-bar-divider {
+  width: 1px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.5);
+  margin-left: 3.5px;
+}
+
+.bus-number-tag {
+  align-self: flex-start;
+  background: #3eae6f;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-step {
+  display: flex;
+  gap: 12px;
+}
+
+.timeline-icon-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #b7d9a8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.timeline-step.done .timeline-icon,
+.timeline-step.active .timeline-icon {
+  background: #3eae6f;
+}
+
+.timeline-line {
+  width: 2px;
+  flex: 1;
+  min-height: 20px;
+  background: #b7d9a8;
+}
+
+.timeline-step.done .timeline-line {
+  background: #3eae6f;
+}
+
+.timeline-text {
+  padding-bottom: 16px;
+}
+
+.timeline-label {
+  margin: 0;
+  font-size: 13.5px;
+  color: #16351f;
+  font-weight: 500;
+}
+
+.timeline-step.active .timeline-label {
+  font-weight: 700;
+}
+
+.timeline-time {
+  font-size: 12px;
+  color: #5a8a5a;
+}
+
+@media (min-width: 768px) {
+  .bus-list {
+    max-width: 480px;
+  }
+
+  .asosiy-title {
+    font-size: 26px;
+  }
+}
